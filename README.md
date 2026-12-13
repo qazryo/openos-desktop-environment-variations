@@ -6,7 +6,11 @@ endorsed by Bekir or by the OpenOS and OpenKernel projects.
 Fan-made logo variants of OpenOS, the operating system, for its desktop
 environment editions: **XFCE**, **GNOME**, **KDE Plasma** and **Cinnamon**.
 
-![Fan-made OpenOS wordmark variants for XFCE, GNOME, KDE Plasma and Cinnamon](docs/desktop-editions.png)
+| XFCE | GNOME |
+| --- | --- |
+| ![OpenOS XFCE](logos/openos/openos-wordmark-xfce.png) | ![OpenOS GNOME](logos/openos/openos-wordmark-gnome.png) |
+| **KDE Plasma** | **Cinnamon** |
+| ![OpenOS KDE Plasma](logos/openos/openos-wordmark-kde.png) | ![OpenOS Cinnamon](logos/openos/openos-wordmark-cinnamon.png) |
 
 This is a fan-made fork of
 [openos-and-openkernel-logos](https://github.com/Bekir5959/openos-and-openkernel-logos)
@@ -14,7 +18,7 @@ by Bekir. The original logos, their meaning and their rules come from the
 upstream repository: [`MEANING.md`](MEANING.md).
 
 - **Original copyright:** © 2026 Bekir (https://github.com/Bekir5959).
-- **Fork changes (fan made):** © 2026 <YOUR NAME> (https://github.com/<YOUR-USERNAME>).
+- **Fork changes (fan made):** © 2026 qazryo (https://github.com/qazryo).
 - **Licence:** every file in this repository, except `LICENSE`, is licensed
   under CC BY-NC-SA 4.0. The full text is in [`LICENSE`](LICENSE). Because
   of ShareAlike, the variants in this fork use the same licence.
@@ -35,12 +39,11 @@ upstream repository: [`MEANING.md`](MEANING.md).
 
 | Path | What it is |
 | --- | --- |
-| `logos/desktops/openos-wordmark-xfce.svg` | Fan-made: OpenOS wordmark with the XFCE mouse badge at the lower right. |
-| `logos/desktops/openos-wordmark-gnome.svg` | Fan-made: OpenOS wordmark with the GNOME badge below the "S". |
-| `logos/desktops/openos-wordmark-kde.svg` | Fan-made: OpenOS wordmark with the KDE Plasma emblem replacing the "O" of "OS". |
-| `logos/desktops/openos-wordmark-cinnamon.svg` | Fan-made: OpenOS wordmark with the Cinnamon emblem replacing the "O" of "OS". |
-| `docs/desktop-editions.png` | All four fan-made variants on one sheet, as shown above. |
-| `logos/openos/`, `logos/openkernel/`, `web/` | Unchanged upstream files (see the upstream repository). |
+| `logos/openos/openos-wordmark-xfce.png` | Fan-made: OpenOS wordmark with the XFCE mouse badge at the lower right. |
+| `logos/openos/openos-wordmark-gnome.png` | Fan-made: OpenOS wordmark with the GNOME badge below the "S". |
+| `logos/openos/openos-wordmark-kde.png` | Fan-made: OpenOS wordmark with the KDE Plasma emblem replacing the "O" of "OS". |
+| `logos/openos/openos-wordmark-cinnamon.png` | Fan-made: OpenOS wordmark with the Cinnamon emblem replacing the "O" of "OS". |
+| other files in `logos/`, `web/` | Unchanged upstream files (see the upstream repository). |
 
 Files without a suffix are drawn in ink for light backgrounds. Files ending
 in `-light` are drawn in paper colour for dark backgrounds.
@@ -57,15 +60,6 @@ in `-light` are drawn in paper colour for dark backgrounds.
 
 Use only these colours for the OpenOS part. The desktop badges keep their
 own official colours.
-
-### Badge placement
-
-- XFCE: small badge at the lower right of the wordmark.
-- GNOME: badge below and to the right of the "S".
-- KDE Plasma: emblem replaces the "O" of "OS".
-- Cinnamon: emblem replaces the "O" of "OS".
-- Leave clear space around the whole variant of at least the height of the
-  nazar O. Badges must not touch the letters, except where they replace one.
 
 ### Do not
 
@@ -97,7 +91,7 @@ When you use a logo, changed or not, credit it like this:
 
 > OpenOS logo by Bekir (https://github.com/Bekir5959/openos-and-openkernel-logos),
 > licensed under CC BY-NC-SA 4.0 (https://creativecommons.org/licenses/by-nc-sa/4.0/).
-> Fan-made desktop-edition variants by <YOUR NAME> (https://github.com/<YOUR-USERNAME>/<FORK-REPO>), changed.
+> Fan-made desktop-edition variants by qazryo (https://github.com/qazryo/openos-desktop-environment-variations), changed.
 
 Name the logo you used. Always add "changed" and "fan made" for the variants
 in this fork.
