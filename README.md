@@ -1,20 +1,32 @@
-# OpenOS and OpenKernel logos
+# OpenOS desktop-edition logos (fan made fork)
 
-The official logos of OpenOS, the operating system, and OpenKernel, its
-kernel.
+**This is a fan-made, unofficial project.** It is not made, approved or
+endorsed by Bekir or by the OpenOS and OpenKernel projects.
 
-![The OpenOS logo, the OpenKernel logo, the two wordmarks and the three lockups](docs/overview.png)
+Fan-made logo variants of OpenOS, the operating system, for its desktop
+environment editions: **XFCE**, **GNOME**, **KDE Plasma** and **Cinnamon**.
 
-What the logos mean: [`MEANING.md`](MEANING.md).
+![Fan-made OpenOS wordmark variants for XFCE, GNOME, KDE Plasma and Cinnamon](docs/desktop-editions.png)
 
-- **Copyright:** © 2026 Bekir (https://github.com/Bekir5959).
-- **Licence:** every file in this repository, except `LICENSE` (the text of
-  the licence itself), is licensed under the Creative Commons
-  Attribution-NonCommercial-ShareAlike 4.0 International licence
-  (CC BY-NC-SA 4.0). The full text is in [`LICENSE`](LICENSE).
-- **Trademarks:** the names and logos are trademarks of Bekir. Their use is
-  governed by [`TRADEMARKS.md`](TRADEMARKS.md). The licence does not grant
-  trademark rights.
+This is a fan-made fork of
+[openos-and-openkernel-logos](https://github.com/Bekir5959/openos-and-openkernel-logos)
+by Bekir. The original logos, their meaning and their rules come from the
+upstream repository: [`MEANING.md`](MEANING.md).
+
+- **Original copyright:** © 2026 Bekir (https://github.com/Bekir5959).
+- **Fork changes (fan made):** © 2026 <YOUR NAME> (https://github.com/<YOUR-USERNAME>).
+- **Licence:** every file in this repository, except `LICENSE`, is licensed
+  under CC BY-NC-SA 4.0. The full text is in [`LICENSE`](LICENSE). Because
+  of ShareAlike, the variants in this fork use the same licence.
+- **Trademarks:** the names and logos OpenOS and OpenKernel are trademarks
+  of Bekir, governed by [`TRADEMARKS.md`](TRADEMARKS.md). The licence does
+  not grant trademark rights. This fan-made fork is **not official** and is
+  not endorsed by Bekir.
+- **Third-party marks:** the XFCE, GNOME, KDE and Cinnamon logos belong to
+  their respective projects and are subject to their own licences and
+  trademark policies. They are **not** covered by CC BY-NC-SA 4.0 here.
+  This fork is not affiliated with or endorsed by those projects. See
+  [Third-party logos](#third-party-logos).
 - **Commercial use** needs written permission (see
   [`TRADEMARKS.md`](TRADEMARKS.md), section 9), except for the uses that
   section 3 of the policy allows.
@@ -23,21 +35,15 @@ What the logos mean: [`MEANING.md`](MEANING.md).
 
 | Path | What it is |
 | --- | --- |
-| `logos/openos/openos-mark.svg` | OpenOS logo: a single-line figure whose head is the OpenKernel logo. For 40 px tall and above. |
-| `logos/openos/openos-mark-small.svg` | OpenOS logo for 16 to 40 px: heavier line, solid head. |
-| `logos/openos/openos-wordmark.svg` | The name "ʘpenOS", the O drawn as the OpenKernel logo. |
-| `logos/openos/openos-lockup.svg` | Logo and name together. |
-| `logos/openos/openos-lockup-nazar-o.svg` | Logo and name, the O of the name drawn as the OpenKernel logo. |
-| `logos/openkernel/openkernel-mark.svg` | OpenKernel logo: the nazar, a tilted ring with an off-centre dot. |
-| `logos/openkernel/openkernel-wordmark.svg` | The name "ʘpenKernel". |
-| `logos/openkernel/openkernel-lockup.svg` | Logo and name together. |
-| `logos/openkernel/openkernel-favicon.svg` | OpenKernel logo for browser tabs. |
-| `docs/overview.png` | All the logos on one sheet, as shown above. |
-| `web/` | Website icons for OpenOS: `favicon.ico`, `favicon.svg`, `apple-touch-icon.png`, `icon-192.png`, `icon-512.png`, `icon-512-maskable.png`, `site.webmanifest` and `head-snippet.html`, the lines to paste into a page's `<head>`. |
+| `logos/desktops/openos-wordmark-xfce.svg` | Fan-made: OpenOS wordmark with the XFCE mouse badge at the lower right. |
+| `logos/desktops/openos-wordmark-gnome.svg` | Fan-made: OpenOS wordmark with the GNOME badge below the "S". |
+| `logos/desktops/openos-wordmark-kde.svg` | Fan-made: OpenOS wordmark with the KDE Plasma emblem replacing the "O" of "OS". |
+| `logos/desktops/openos-wordmark-cinnamon.svg` | Fan-made: OpenOS wordmark with the Cinnamon emblem replacing the "O" of "OS". |
+| `docs/desktop-editions.png` | All four fan-made variants on one sheet, as shown above. |
+| `logos/openos/`, `logos/openkernel/`, `web/` | Unchanged upstream files (see the upstream repository). |
 
 Files without a suffix are drawn in ink for light backgrounds. Files ending
-in `-light` are drawn in paper colour for dark backgrounds. `favicon.svg`
-switches between the two by itself.
+in `-light` are drawn in paper colour for dark backgrounds.
 
 ## Using the logos
 
@@ -45,70 +51,67 @@ switches between the two by itself.
 
 | Name | Value | Use |
 | --- | --- | --- |
-| Ink | `#1B2559` | The logos on light backgrounds |
-| Paper | `#F3F1EA` | The logos on dark backgrounds |
+| Ink | `#1B2559` | The OpenOS wordmark on light backgrounds |
+| Paper | `#F3F1EA` | The OpenOS wordmark on dark backgrounds |
 | Night | `#141A33` | Dark background |
 
-Use only these colours for the logos.
+Use only these colours for the OpenOS part. The desktop badges keep their
+own official colours.
 
-### Clear space and size
+### Badge placement
 
-- Leave empty space on every side of a logo:
-  - OpenOS logo and lockups: at least the height of the figure's head
-    (5u, about one fifth of the figure's height);
-  - wordmarks: at least the height of the nazar O;
-  - OpenKernel logo alone: at least half its height.
-- Minimum sizes: `openos-mark.svg` 40 px tall, `openos-mark-small.svg`
-  16 px tall (use it between 16 and 40 px), wordmarks 14 px cap height.
+- XFCE: small badge at the lower right of the wordmark.
+- GNOME: badge below and to the right of the "S".
+- KDE Plasma: emblem replaces the "O" of "OS".
+- Cinnamon: emblem replaces the "O" of "OS".
+- Leave clear space around the whole variant of at least the height of the
+  nazar O. Badges must not touch the letters, except where they replace one.
 
 ### Do not
 
+- present these variants as official OpenOS, OpenKernel, XFCE, GNOME, KDE
+  or Cinnamon artwork;
 - stretch, squash, rotate or crop a logo;
-- change its line, its proportions or its colours;
-- add shadows, outlines, gradients or other effects;
+- change the wordmark's line, proportions or colours;
+- recolour the desktop badges or add shadows, outlines or gradients;
 - set the names in another typeface or redraw them;
+- combine a badge with the wordmark in ways other than shown here;
 - put a logo on a background where it is hard to see.
 
-### Construction
+## Third-party logos
 
-The unit u is the width of the line.
+| Badge | Project | Where to check its terms |
+| --- | --- | --- |
+| XFCE mouse | Xfce | https://www.xfce.org |
+| GNOME foot | GNOME Foundation | https://foundation.gnome.org/logo-and-trademarks/ |
+| KDE emblem | KDE e.V. | https://kde.org/stuff/clipart/ |
+| Cinnamon emblem | Linux Mint | https://linuxmint.com |
 
-- The OpenOS figure is 24u tall and 21u wide. The arm starts at half the
-  height, and the line crosses itself one fifth of the height from the top.
-- The loop of the raised hand has an inner gap of 1u. The head sits 1u from
-  the arm and 1u from the body, and its top is level with the top of the
-  loop.
-- The head is the OpenKernel logo: an ellipse tilted by −28°, with a ring
-  1u thick on average and a dot set off the centre.
-- In a lockup the letters' stems are as thick as the figure's line, and the
-  middle of the capitals sits on the line where the arm starts.
+Check each project's current licence and trademark rules before publishing
+or distributing these variants. If a project does not allow the use, remove
+that variant.
 
 ## Credit
 
 When you use a logo, changed or not, credit it like this:
 
 > OpenOS logo by Bekir (https://github.com/Bekir5959/openos-and-openkernel-logos),
-> licensed under CC BY-NC-SA 4.0 (https://creativecommons.org/licenses/by-nc-sa/4.0/)
+> licensed under CC BY-NC-SA 4.0 (https://creativecommons.org/licenses/by-nc-sa/4.0/).
+> Fan-made desktop-edition variants by <YOUR NAME> (https://github.com/<YOUR-USERNAME>/<FORK-REPO>), changed.
 
-Name the logo you used, and add "changed" if you changed it.
+Name the logo you used. Always add "changed" and "fan made" for the variants
+in this fork.
 [`TRADEMARKS.md`](TRADEMARKS.md), section 2, says where the credit can go.
-
-## The logos inside OpenOS and OpenKernel
-
-OpenOS and OpenKernel carry these logos in their programs. Their source
-repository allows this with an additional permission under section 7 of the
-GNU General Public License, in its file `LOGO-EXCEPTION.md`. Inside the
-programs the logos keep the licence and the rules described here.
 
 ## Typeface
 
 The letters of the names are drawn from Instrument Sans, by the Instrument
-Sans Project Authors (https://github.com/Instrument/instrument-sans), which
-is licensed under the SIL Open Font License 1.1. They are part of the
-artwork and are not the font software; no font is distributed here.
+Sans Project Authors (https://github.com/Instrument/instrument-sans),
+licensed under the SIL Open Font License 1.1. They are part of the artwork
+and are not the font software; no font is distributed here.
 
 ## Changes and questions
 
-Only Bekir changes the logo files. Pull requests that change them are not
-accepted. For questions and permission requests, open an issue in this
-repository or write to Bekir on Discord (bekir.00).
+Questions about this fan-made fork: open an issue here. Questions about the
+original logos or trademark permission: contact Bekir through the upstream
+repository or on Discord (bekir.00).
